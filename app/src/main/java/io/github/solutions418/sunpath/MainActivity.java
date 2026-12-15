@@ -129,7 +129,29 @@ public class MainActivity extends Activity implements SensorEventListener, Camer
         return testNow != 0 ? testNow : System.currentTimeMillis();
     }
 
-    private final LocationListener locationListener = this::onLocation;
+    // A full implementation, not a lambda: before Android 11 the other methods
+    // have no default bodies, so a lambda crashes (AbstractMethodError) when
+    // location is switched on or off while the app is open.
+    private final LocationListener locationListener = new LocationListener() {
+        @Override
+        public void onLocationChanged(Location l) {
+            onLocation(l);
+        }
+
+        @Override
+        public void onStatusChanged(String provider, int status, Bundle extras) {
+        }
+
+        @Override
+        public void onProviderEnabled(String provider) {
+            updateMessage();
+        }
+
+        @Override
+        public void onProviderDisabled(String provider) {
+            updateMessage();
+        }
+    };
 
     private final Runnable ticker = new Runnable() {
         @Override
