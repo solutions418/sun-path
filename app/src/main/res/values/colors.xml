@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FF000000</color>
+    <color name="panel">#A0101418</color>
+    <color name="text_primary">#FFECEFF1</color>
+    <color name="text_secondary">#FFB0BEC5</color>
+    <color name="accent">#FFFFC107</color>
+    <color name="warning">#E0FF8F00</color>
+    <color name="path_today">#FFFFD54F</color>
+    <color name="path_summer">#FFFF7043</color>
+    <color name="path_equinox">#FF66BB6A</color>
+    <color name="path_winter">#FF4FC3F7</color>
+    <color name="icon_background">#FF0D47A1</color>
+</resources>

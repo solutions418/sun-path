@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sun Path</string>
+    <string name="calibrate">Calibrate</string>
+    <string name="nudge">Nudge</string>
+    <string name="snapshot">Snapshot</string>
+    <string name="reset">Reset</string>
+    <string name="done">Done</string>
+    <string name="allow">Allow</string>
+    <string name="open_settings">Settings</string>
+
+    <string name="sun_now">now</string>
+    <string name="sun_below">now (below horizon)</string>
+    <string name="sun">Sun</string>
+
+    <string name="sunrise_sunset">Sunrise %1$s · Sunset %2$s</string>
+    <string name="always_up">Sun stays up all day (no sunset)</string>
+    <string name="always_down">Sun doesn\'t rise today</string>
+    <string name="noon_daylength">Solar noon %1$s (%2$d° up) · Daylight %3$dh %4$02dm</string>
+    <string name="noon_only">Solar noon %1$s (%2$d° up)</string>
+    <string name="sun_position">Sun now: %1$d° %2$s, %3$d° up</string>
+    <string name="sun_position_down">Sun now: %1$d° %2$s, %3$d° below the horizon</string>
+    <string name="camera_heading">View: %1$d° %2$s true, %3$d° up · Compass %4$s</string>
+    <string name="location_line">%1$s · ±%2$d m · Declination %3$s</string>
+    <string name="location_saved">%1$s (saved %2$s, waiting for GPS) · Declination %3$s</string>
+    <string name="waiting_location">Waiting for a GPS fix… Go outdoors with a clear view of the sky.</string>
+    <string name="times_in">Times in %1$s</string>
+
+    <string name="legend_today">Today</string>
+    <string name="legend_summer">%1$s summer solstice</string>
+    <string name="legend_winter">%1$s winter solstice</string>
+    <string name="legend_equinox">%1$s / %2$s equinox</string>
+
+    <string name="accuracy_high">good</string>
+    <string name="accuracy_medium">fair</string>
+    <string name="accuracy_low">poor</string>
+    <string name="accuracy_unreliable">uncalibrated</string>
+    <string name="compass_warning">Compass accuracy is %1$s. Tap to calibrate.</string>
+    <string name="interference_warning">Magnetic interference (%1$d µT). Move away from metal, cars and magnets.</string>
+    <string name="no_orientation_sensor">This phone has no compass/orientation sensor, so the paths can\'t follow the camera.</string>
+
+    <string name="calibrate_title">Calibrate the compass</string>
+    <string name="calibrate_text">Hold the phone and trace a big figure-8 in the air a few times, twisting and tilting it as you go. Keep away from metal, cars, magnets and power lines.</string>
+    <string name="calibrate_status">Compass accuracy: %1$s</string>
+
+    <string name="nudge_hint">Drag to move the paths, pinch to resize them. Tap the real sun to put the computed sun on it.</string>
+    <string name="nudge_values">Offset %1$s, %2$s · size %3$d%%</string>
+    <string name="right">%1$.1f° right</string>
+    <string name="left">%1$.1f° left</string>
+    <string name="up">%1$.1f° up</string>
+    <string name="down">%1$.1f° down</string>
+
+    <string name="perm_needed">Sun Path needs the camera (to draw the paths over the live view) and location (to work out where the sun is). Nothing leaves the phone: the app has no internet access.</string>
+    <string name="perm_camera_denied">Camera access is off, so the paths are drawn without the camera view.</string>
+    <string name="perm_location_denied">Location access is off. Turn it on so the app can work out the sun\'s path for where you are.</string>
+    <string name="location_off">Location is turned off on this phone. Turn it on to get a GPS fix.</string>
+
+    <string name="no_camera">No back camera found.</string>
+    <string name="camera_error">Camera error (%1$d).</string>
+    <string name="camera_error_text">Camera error: %1$s</string>
+    <string name="saved">Saved to Pictures/SunPath</string>
+    <string name="save_failed">Couldn\'t save the snapshot: %1$s</string>
+    <string name="stamp_title">Sun Path · %1$s</string>
+</resources>
