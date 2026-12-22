@@ -42,12 +42,35 @@
             android:orientation="vertical"
             android:padding="10dp">
 
+            <!-- first line with the small info icon tucked at its end;
+                 the negative margins keep the icon from adding any height -->
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
             <TextView
                 android:id="@+id/rise_set"
                 style="@style/InfoText"
+                android:layout_marginEnd="30dp"
                 android:textColor="@color/text_primary"
                 android:textSize="18sp"
                 android:textStyle="bold" />
+
+            <ImageButton
+                android:id="@+id/about"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_gravity="top|end"
+                android:layout_marginTop="-6dp"
+                android:layout_marginEnd="-6dp"
+                android:layout_marginBottom="-8dp"
+                android:alpha="0.55"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:contentDescription="@string/about"
+                android:padding="7dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_info" />
+            </FrameLayout>
 
             <TextView android:id="@+id/noon" style="@style/InfoText" />
 

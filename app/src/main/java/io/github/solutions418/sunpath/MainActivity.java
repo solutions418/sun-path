@@ -19,6 +19,7 @@ package io.github.solutions418.sunpath;
 
 import android.Manifest;
 import android.app.Activity;
+import android.app.AlertDialog;
 import android.content.ContentResolver;
 import android.content.ContentValues;
 import android.content.Intent;
@@ -48,8 +49,10 @@ import android.os.Handler;
 import android.os.Looper;
 import android.provider.MediaStore;
 import android.provider.Settings;
+import android.text.Html;
 import android.text.SpannableStringBuilder;
 import android.text.Spanned;
+import android.text.method.LinkMovementMethod;
 import android.text.style.ForegroundColorSpan;
 import android.view.Surface;
 import android.view.TextureView;
@@ -222,6 +225,7 @@ public class MainActivity extends Activity implements SensorEventListener, Camer
             updateNudgeText();
         });
         findViewById(R.id.snapshot).setOnClickListener(v -> snapshot());
+        findViewById(R.id.about).setOnClickListener(v -> showAbout());
 
         sensors = getSystemService(SensorManager.class);
         if (sensors != null) {
@@ -876,5 +880,19 @@ public class MainActivity extends Activity implements SensorEventListener, Camer
     void setAccuracyForTest(int accuracy) {
         magAccuracy = accuracy;
         updateWarning();
+    }
+
+    private void showAbout() {
+        AlertDialog d = new AlertDialog.Builder(this)
+                .setTitle(R.string.app_name)
+                .setIcon(R.mipmap.ic_launcher)
+                .setMessage(Html.fromHtml(getString(R.string.about_html, BuildConfig.VERSION_NAME),
+                        Html.FROM_HTML_MODE_LEGACY))
+                .setPositiveButton(R.string.close, null)
+                .show();
+        TextView message = d.findViewById(android.R.id.message);
+        if (message != null) {
+            message.setMovementMethod(LinkMovementMethod.getInstance());
+        }
     }
 }

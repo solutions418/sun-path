@@ -11,4 +11,5 @@
     <color name="path_equinox">#FF66BB6A</color>
     <color name="path_winter">#FF4FC3F7</color>
     <color name="icon_background">#FF0D47A1</color>
+    <color name="icon_border">#FFFF9500</color>
 </resources>

@@ -4,6 +4,8 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+    <!-- Scaled in a little so the paths sit inside the face of the background. -->
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="0.8" android:scaleY="0.8">
     <!-- horizon -->
     <path
         android:strokeColor="#FFECEFF1"
@@ -30,4 +32,5 @@
     <path
         android:fillColor="#FFFFD54F"
         android:pathData="M54,49 m-5.5,0 a5.5,5.5 0 1,0 11,0 a5.5,5.5 0 1,0 -11,0" />
+    </group>
 </vector>

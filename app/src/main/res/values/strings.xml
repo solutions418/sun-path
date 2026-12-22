@@ -61,4 +61,8 @@
     <string name="saved">Saved to Pictures/SunPath</string>
     <string name="save_failed">Couldn\'t save the snapshot: %1$s</string>
     <string name="stamp_title">Sun Path · %1$s</string>
+
+    <string name="about">About</string>
+    <string name="close">Close</string>
+    <string name="about_html"><![CDATA[Version %1$s<br><br>Shows the sun\'s path across the sky through the camera: today, the solstices and the equinoxes, with sunrise, sunset and solar noon.<br><br><a href="https://github.com/solutions418">github.com/solutions418</a><br><br>Free software under the GNU GPL v3. No ads, no tracking, no network access.]]></string>
 </resources>
